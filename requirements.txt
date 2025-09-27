@@ -1,0 +1,6 @@
+streamlit
+PyPDF2
+requests
+mcp
+python-dotenv
+google-genai
